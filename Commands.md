@@ -96,6 +96,9 @@ Aliases of this command: `notes del <ID>`, `notes delete <ID>`.
 ### notes clear
 Removes all user notes.
 
+### notes help
+Displays a brief list of notes commands.
+
 
 
 ## Queues System
