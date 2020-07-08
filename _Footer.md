@@ -1,1 +1,1 @@
-**WOLF Pic Size bot** is developed by [TehGM](https://github.com/TehGM) and licensed under [GNU Affero General Public License v3.0](LICENSE) (GNU AGPL-3.0).
+**WOLF Pic Size bot** is developed by [TehGM](https://github.com/TehGM) and licensed under [GNU Affero General Public License v3.0](https://github.com/TehGM/WolfBot-Size/blob/master/LICENSE) (GNU AGPL-3.0).
