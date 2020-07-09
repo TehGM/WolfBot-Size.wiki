@@ -12,14 +12,14 @@ Joins a specified group.
 
 ### leave
 Leaves current group. This command can only be used in a group chat.
-> This command can only be used by a bot admin.
+> This command can only be used by a [bot admin](Bot-Admins#current-bot-admins).
 #### leave \<group-name\>
 Leaves a group with specified name. Unlike simple `leave`, this command can be used both in group and private message.
-> This command can only be used by a bot admin.
+> This command can only be used by a [bot admin](Bot-Admins#current-bot-admins).
 
 ### clear cache
 Clears bot's data caches, forcing to be re-fetched from the database.
-> This command can only be used by a bot admin.
+> This command can only be used by a [bot admin](Bot-Admins#current-bot-admins).
 
 
 
@@ -119,19 +119,19 @@ Following characters are treated as separators for the provided IDs: `,`, `:`, `
 ### \<queue-name\> queue remove \<IDs\>
 Removes specified IDs from the queue. All values that aren't valid IDs be ignored.  
 Following characters are treated as separators for the provided IDs: `,`, `:`, `.`, `'`, `;`, `-`, `_`, `?`, `!`, `*`, space and new line.
-> This command can only be used by the owner of the queue, and by bot admins.
+> This command can only be used by the owner of the queue, and by [bot admins](Bot-Admins#current-bot-admins).
 
 ### \<queue-name\> queue clear
 Removes all IDs from the queue.
-> This command can only be used by the owner of the queue, and by bot admins.
+> This command can only be used by the owner of the queue, and by [bot admins](Bot-Admins#current-bot-admins).
 
 ### \<queue-name\> queue rename \<new-queue-name\>
 Renames the queue. Renaming will fail if the name is already taken by another queue.
-> This command can only be used by the owner of the queue, and by bot admins.
+> This command can only be used by the owner of the queue, and by [bot admins](Bot-Admins#current-bot-admins).
 
 ### \<queue-name\> queue transfer \<user-ID\>
 Transfers queue ownership to user with specified ID. Transfer will fail if that user already owns a queue.
-> This command can only be used by the owner of the queue, and by bot admins.
+> This command can only be used by the owner of the queue, and by [bot admins](Bot-Admins#current-bot-admins).
 
 ### \<queue-name\> queue info
 Displays info about a queue, like count of IDs, owner, or internal ID.
