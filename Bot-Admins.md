@@ -1,4 +1,3 @@
-# Bot Admins
 Certain [Commands](Commands) require elevated permissions within bots settings. If user executing a command is not a bot admin, the command will result in an error response.
 
 ## Current Bot Admins
