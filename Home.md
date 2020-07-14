@@ -1,9 +1,15 @@
 # Welcome to the WOLF Pic Size bot wiki!
-  
-If you spot a bug or want to suggest a feature or improvement, feel free to open a new [Issue](https://github.com/TehGM/WolfBot-Size/issues).  
 
+A bot is for WOLF (previously Palringo) to help GuessWhat bot content submitters and editors.
+
+Before this bot was created, users had to download an image to their phone, and manually check the dimensions of the image. This bot helps these users by automatically checking and sending dimensions of the image.  
+Additionally, this bot also has some other features that are designed to speed up the process of GuessWhat submissions and edits. See [Features list](#features) for more details.
+ 
 > This wiki is designed to mainly provide bot information to users of the bot instance maintained by [TehGM](https://github.com/TehGM), not for developers.   
 > If you're looking for technical information instead, look at [code repository](..). Some wiki pages might also contain **Technical Information** sub-subsections.
+
+#### Reporting bugs  
+If you spot a bug or want to suggest a feature or improvement, feel free to open a new [Issue](https://github.com/TehGM/WolfBot-Size/issues). 
 
 ## Features
 View all Pic Size bot commands on [Commands](Commands) page.
