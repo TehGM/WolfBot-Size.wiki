@@ -1,6 +1,9 @@
-Welcome to the WOLF Pic Size bot wiki!
+# Welcome to the WOLF Pic Size bot wiki!
+  
+If you spot a bug or want to suggest a feature or improvement, feel free to open a new [Issue](https://github.com/TehGM/WolfBot-Size/issues).  
 
-If you spot a bug or want to suggest a feature or improvement, feel free to open a new [Issue](https://github.com/TehGM/WolfBot-Size/issues).
+> This wiki is designed to mainly provide bot information to users of the bot instance maintained by [TehGM](https://github.com/TehGM), not for developers.   
+> If you're looking for technical information instead, look at [code repository](..). Some wiki pages might also contain **Technical Information** sub-subsections.
 
 ## Features
 View all Pic Size bot commands on [Commands](Commands) page.
