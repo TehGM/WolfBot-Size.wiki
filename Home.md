@@ -31,3 +31,6 @@ If you use `my` as `<queue-name>`, the bot will use a queue tied with your user 
 Bot can store your notes - be it set of IDs, an important reminder or your shopping list. You can see excerpts of your notes in bulk, or access each note individually using its automatically assigned ID.
 
 Due to WOLF protocol limitations, notes cannot be very long.
+
+### Mentions
+This bot can send a private message to selected users whenever their name is mentioned in a group chat. Users that have this feature enabled are chosen by [Bot Admins](Bot-Admins).
