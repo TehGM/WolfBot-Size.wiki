@@ -7,7 +7,7 @@ Displays a brief help message.
 
 ### join \<group-name\>
 Joins a specified group.
-> This command can only be used by a bot admin.
+> This command can only be used by a [bot admin](Bot-Admins#current-bot-admins).
 
 ### leave
 Leaves current group. This command can only be used in a group chat.
@@ -130,7 +130,8 @@ Renames the queue. Renaming will fail if the name is already taken by another qu
 
 ### \<queue-name\> queue transfer \<user-ID\>
 Transfers queue ownership to user with specified ID. Transfer will fail if that user already owns a queue.
-> This command can only be used by the owner of the queue, and by [bot admins](Bot-Admins#current-bot-admins).
+> If the queue is not assigned to anyone yet, this command can be used by any user.  
+> If the queue is already claimed, this command can only be used by the owner of the queue, and by [bot admins](Bot-Admins#current-bot-admins).
 
 ### \<queue-name\> queue info
 Displays info about a queue, like count of IDs, owner, or internal ID.
