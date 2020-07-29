@@ -20,6 +20,10 @@ Leaves a group with specified name. Unlike simple `leave`, this command can be u
 Clears bot's data caches, forcing to be re-fetched from the database.
 > This command can only be used by a [bot admin](Bot-Admins#current-bot-admins).
 
+### reconnect  
+Reconnects the bot, forcing relog.  
+> This command can only be used by a [bot admin](Bot-Admins#current-bot-admins).
+
 
 
 ## Size Checking
