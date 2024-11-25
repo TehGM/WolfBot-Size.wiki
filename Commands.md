@@ -1,5 +1,6 @@
-In groups, all commands require `!size ` prefix, for example: `!size help`.  
-In private messages, the prefix can be skipped - either `!size help` or `help` will work.
+> [!NOTE]
+> In groups, all commands require `!size ` prefix, for example: `!size help`.  
+> In private messages, the prefix can be skipped - either `!size help` or `help` will work.
 
 ## General
 ### help
