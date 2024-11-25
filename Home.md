@@ -2,6 +2,9 @@
 
 A bot is for WOLF (previously Palringo) to help GuessWhat bot content submitters and editors.
 
+> [!TIP]
+> View all Pic Size bot commands on [Commands](Commands) page.
+
 Before this bot was created, users had to download an image to their phone, and manually check the dimensions of the image. This bot helps these users by automatically checking and sending dimensions of the image.  
 Additionally, this bot also has some other features that are designed to speed up the process of GuessWhat submissions and edits. See [Features list](#features) for more details.
  
@@ -12,7 +15,6 @@ Additionally, this bot also has some other features that are designed to speed u
 If you spot a bug or want to suggest a feature or improvement, feel free to open a new [Issue](https://github.com/TehGM/WolfBot-Size/issues). 
 
 ## Features
-View all Pic Size bot commands on [Commands](Commands) page.
 
 ### Size checking
 The core feature of the bot. The bot will automatically post sizes of posted images. The bot can also check size of image from URL with a special command. The automatic checking options can be configured, too.
