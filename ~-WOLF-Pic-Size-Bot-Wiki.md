@@ -1,4 +1,4 @@
-# ~ Welcome to the WOLF Pic Size bot wiki!
+# Welcome to the WOLF Pic Size bot wiki!
 
 A bot is for WOLF (previously Palringo) to help GuessWhat bot content submitters and editors.
 
